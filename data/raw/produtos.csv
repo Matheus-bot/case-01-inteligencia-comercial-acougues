@@ -1,0 +1,51 @@
+id_produto,nome_produto,categoria,custo,preco_venda
+1,Alcatra,Bovinos,32.66,46.01
+2,Linguiça Artesanal,Embutidos,17.14,23.55
+3,Fraldinha,Bovinos,32.91,49.02
+4,Alcatra,Bovinos,34.26,44.88
+5,Patinho,Bovinos,27.14,37.53
+6,Peito de Frango,Aves,11.54,15.73
+7,Picanha,Bovinos,44.6,56.26
+8,Linguiça Artesanal,Embutidos,18.81,23.95
+9,Costela Suína,Suínos,26.13,35.55
+10,Frango Inteiro,Aves,10.77,16.91
+11,Frango Inteiro,Aves,9.0,11.69
+12,Peito de Frango,Aves,13.77,20.82
+13,Linguiça Toscana,Embutidos,19.28,26.8
+14,Patinho,Bovinos,32.98,42.82
+15,Frango Inteiro,Aves,8.64,10.94
+16,Alcatra,Bovinos,31.07,40.58
+17,Linguiça Toscana,Embutidos,17.17,23.78
+18,Costela Suína,Suínos,26.97,38.71
+19,Peito de Frango,Aves,16.03,20.1
+20,Alcatra,Bovinos,34.77,50.0
+21,Fraldinha,Bovinos,33.38,45.7
+22,Fraldinha,Bovinos,31.04,43.73
+23,Fraldinha,Bovinos,34.8,52.79
+24,Peito de Frango,Aves,16.39,25.48
+25,Fraldinha,Bovinos,33.89,48.39
+26,Patinho,Bovinos,27.07,41.06
+27,Peito de Frango,Aves,16.67,26.23
+28,Picanha,Bovinos,47.19,67.06
+29,Alcatra,Bovinos,36.5,56.86
+30,Fraldinha,Bovinos,29.68,39.6
+31,Costela Suína,Suínos,26.63,34.08
+32,Frango Inteiro,Aves,13.71,21.83
+33,Peito de Frango,Aves,15.36,19.89
+34,Frango Inteiro,Aves,14.63,19.13
+35,Peito de Frango,Aves,16.11,22.52
+36,Patinho,Bovinos,32.5,49.22
+37,Patinho,Bovinos,30.99,43.07
+38,Linguiça Artesanal,Embutidos,19.07,27.29
+39,Alcatra,Bovinos,31.74,40.38
+40,Picanha,Bovinos,47.12,62.69
+41,Patinho,Bovinos,26.05,39.02
+42,Picanha,Bovinos,44.6,69.89
+43,Linguiça Artesanal,Embutidos,16.5,21.99
+44,Frango Inteiro,Aves,9.5,12.31
+45,Costela Suína,Suínos,24.03,32.09
+46,Frango Inteiro,Aves,13.65,17.98
+47,Alcatra,Bovinos,34.61,47.56
+48,Linguiça Toscana,Embutidos,16.27,24.49
+49,Alcatra,Bovinos,30.42,45.78
+50,Alcatra,Bovinos,31.74,41.79

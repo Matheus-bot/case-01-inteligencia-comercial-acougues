@@ -1,0 +1,501 @@
+id_cliente,nome_cliente,cidade,data_cadastro
+1,Dr. João Felipe Azevedo,Campinas,2025-08-18
+2,Levi Cunha,Campinas,2025-08-05
+3,Sara Gonçalves,Itu,2025-05-23
+4,Natália Casa Grande,Indaiatuba,2025-05-08
+5,Davi Miguel da Cruz,Sorocaba,2025-08-15
+6,Dra. Zoe da Luz,Indaiatuba,2025-02-20
+7,Dra. Mariane Pacheco,Sorocaba,2025-11-30
+8,Maria Cecília Câmara,Indaiatuba,2025-01-08
+9,Thomas Monteiro,Campinas,2025-05-02
+10,Benicio Camargo,Itu,2025-07-28
+11,Emanuel Vieira,Campinas,2025-09-04
+12,Mariana Peixoto,Indaiatuba,2025-07-25
+13,Matheus Garcia,Itu,2025-03-26
+14,Nina Moura,Itu,2025-01-02
+15,Yuri Albuquerque,Itu,2025-05-16
+16,Bruna Rodrigues,Itu,2025-05-27
+17,Juliana Vargas,Sorocaba,2025-12-23
+18,Manuela Camargo,Itu,2025-12-05
+19,Pedro Henrique Castro,Campinas,2025-03-21
+20,Agatha Silveira,Campinas,2025-06-01
+21,Sra. Sarah Teixeira,Sorocaba,2025-01-30
+22,Thiago Caldeira,Indaiatuba,2025-10-05
+23,Letícia Porto,Indaiatuba,2025-06-10
+24,Fernanda Cassiano,Sorocaba,2025-01-26
+25,Sr. Vitor Hugo Vasconcelos,Sorocaba,2025-09-02
+26,Agatha Peixoto,Campinas,2025-09-29
+27,Dr. Antony Camargo,Sorocaba,2025-01-30
+28,Dr. Isaque Araújo,Campinas,2025-02-11
+29,Bruno Barros,Sorocaba,2025-02-05
+30,Sra. Ana Lívia Teixeira,Campinas,2025-02-04
+31,Carolina Cardoso,Indaiatuba,2025-07-26
+32,Olívia Novaes,Campinas,2025-10-19
+33,João Moura,Sorocaba,2025-10-24
+34,Mariana Cunha,Sorocaba,2025-01-21
+35,Gabriela Silva,Itu,2025-02-11
+36,Murilo Rios,Sorocaba,2025-12-03
+37,Maria Fernanda Macedo,Sorocaba,2025-10-17
+38,Milena Campos,Salto,2025-06-11
+39,Henry Gabriel Azevedo,Salto,2025-04-15
+40,Sr. Yuri da Conceição,Salto,2025-05-03
+41,Hellena Abreu,Campinas,2025-07-22
+42,Bento da Conceição,Salto,2025-12-10
+43,Arthur Gabriel Farias,Salto,2025-08-23
+44,Théo da Costa,Indaiatuba,2025-02-07
+45,Ryan Cunha,Sorocaba,2025-08-23
+46,Caroline Silveira,Indaiatuba,2025-10-16
+47,Olívia da Cruz,Sorocaba,2025-02-07
+48,Maria Luísa Correia,Sorocaba,2025-04-20
+49,Calebe Ribeiro,Campinas,2025-05-16
+50,Maria Lima,Indaiatuba,2025-06-28
+51,Nina Siqueira,Salto,2025-05-06
+52,Carlos Eduardo Araújo,Campinas,2025-05-26
+53,Maitê Caldeira,Sorocaba,2025-08-13
+54,Gael Correia,Salto,2025-12-27
+55,Melissa Carvalho,Sorocaba,2025-11-10
+56,Emilly da Mota,Sorocaba,2025-01-05
+57,Isadora Barbosa,Indaiatuba,2025-06-03
+58,Beatriz Aragão,Salto,2025-03-10
+59,Ágatha Albuquerque,Indaiatuba,2025-03-01
+60,Isaac Cavalcante,Campinas,2025-10-11
+61,Raquel Mendes,Salto,2025-05-20
+62,Murilo Araújo,Campinas,2025-11-06
+63,Mateus Abreu,Campinas,2025-06-25
+64,Julia Viana,Salto,2025-12-18
+65,Laura Lima,Itu,2025-09-16
+66,Dra. Raquel Cassiano,Indaiatuba,2025-05-09
+67,Juan Cunha,Itu,2025-02-17
+68,Vitor Hugo Araújo,Indaiatuba,2025-05-22
+69,Sra. Ana Laura Aragão,Salto,2025-01-02
+70,Pietra Montenegro,Salto,2025-03-08
+71,Eduarda Araújo,Itu,2025-03-24
+72,Anna Liz Cirino,Itu,2025-10-10
+73,Bernardo Rocha,Indaiatuba,2025-10-15
+74,Nathan Campos,Indaiatuba,2025-02-27
+75,Isadora Pacheco,Campinas,2025-12-20
+76,Ana Cecília Pinto,Indaiatuba,2025-10-07
+77,Otto Ribeiro,Sorocaba,2025-07-09
+78,Stephany Dias,Campinas,2025-10-10
+79,Gustavo Rios,Campinas,2025-08-09
+80,Sra. Isabella da Luz,Salto,2025-01-22
+81,Caroline Rios,Indaiatuba,2025-07-06
+82,Letícia Marques,Campinas,2025-07-03
+83,Sr. Anthony Marques,Campinas,2025-12-16
+84,Beatriz Barbosa,Indaiatuba,2025-12-08
+85,Hadassa Montenegro,Sorocaba,2025-07-01
+86,Davi Lucca Ferreira,Sorocaba,2025-07-28
+87,Joaquim Freitas,Campinas,2025-03-21
+88,Emanuel Macedo,Campinas,2025-03-25
+89,Liz Pimenta,Indaiatuba,2025-07-31
+90,Vitória Albuquerque,Salto,2025-04-02
+91,Letícia Ribeiro,Campinas,2025-07-30
+92,Davi Luiz da Luz,Campinas,2025-05-17
+93,Cauê Souza,Indaiatuba,2025-12-26
+94,Daniela da Mata,Indaiatuba,2025-07-15
+95,Gustavo Henrique Silva,Campinas,2025-08-29
+96,Sr. João Montenegro,Itu,2025-04-13
+97,Isis Aragão,Salto,2025-06-29
+98,Otávio da Mota,Campinas,2025-04-27
+99,Alexandre Farias,Campinas,2025-01-13
+100,João Castro,Salto,2025-07-24
+101,Sra. Mariane Novais,Indaiatuba,2025-05-23
+102,Daniel Barbosa,Salto,2025-05-23
+103,Srta. Ísis Andrade,Sorocaba,2025-11-25
+104,Sr. Pedro Cardoso,Sorocaba,2025-07-24
+105,Leandro Fonseca,Indaiatuba,2025-06-19
+106,Luiz Henrique Costela,Salto,2025-03-01
+107,Isadora Rios,Sorocaba,2025-04-02
+108,Luiz Gustavo Vasconcelos,Indaiatuba,2025-05-16
+109,Maria Luísa Pinto,Sorocaba,2025-02-25
+110,Srta. Isabela Castro,Salto,2025-08-11
+111,Noah Alves,Itu,2025-06-10
+112,Lucas Gabriel Viana,Sorocaba,2025-11-07
+113,Isadora da Mata,Itu,2025-03-01
+114,Cauê Garcia,Campinas,2025-10-23
+115,Ravy Câmara,Indaiatuba,2025-05-11
+116,Raul Ferreira,Itu,2025-12-29
+117,Ian Câmara,Sorocaba,2025-01-01
+118,Gael Guerra,Campinas,2025-10-03
+119,Dr. Bernardo Vargas,Itu,2025-07-06
+120,Luiz Fernando Ramos,Salto,2025-02-05
+121,Maria Liz Rocha,Salto,2025-11-16
+122,Luísa Alves,Indaiatuba,2025-12-06
+123,José Pedro Cavalcanti,Sorocaba,2025-06-03
+124,Julia Andrade,Itu,2025-06-08
+125,Pedro Henrique Ferreira,Itu,2025-06-17
+126,Sra. Maya Pereira,Salto,2025-12-23
+127,Bruna Gomes,Campinas,2025-10-11
+128,Esther da Cunha,Itu,2025-04-09
+129,Pedro Henrique Abreu,Itu,2025-12-07
+130,Zoe Rodrigues,Campinas,2025-12-13
+131,Dra. Fernanda Fonseca,Sorocaba,2025-11-12
+132,Ana Lívia Rios,Itu,2025-06-04
+133,Dr. Davi Silveira,Indaiatuba,2025-10-08
+134,Thiago das Neves,Salto,2025-06-05
+135,Maria Luísa Duarte,Itu,2025-04-18
+136,Laís Novaes,Sorocaba,2025-10-24
+137,Gael Leão,Salto,2025-12-02
+138,Maria Helena Rocha,Itu,2025-08-27
+139,Srta. Liz Guerra,Campinas,2025-08-15
+140,Agatha da Rosa,Itu,2025-09-19
+141,Gustavo Henrique Lopes,Indaiatuba,2025-03-28
+142,Luna Martins,Sorocaba,2025-05-26
+143,Melina Rocha,Sorocaba,2025-12-06
+144,Thomas Melo,Indaiatuba,2025-06-21
+145,Srta. Antonella da Paz,Salto,2025-05-01
+146,Lívia Borges,Campinas,2025-04-26
+147,Leonardo Câmara,Indaiatuba,2025-03-17
+148,Diogo Alves,Campinas,2025-01-24
+149,Joaquim Melo,Sorocaba,2025-09-01
+150,Ana Sophia Marques,Itu,2025-02-07
+151,Evelyn Silva,Sorocaba,2025-08-01
+152,Sra. Sabrina Guerra,Itu,2025-04-10
+153,Diogo Rezende,Itu,2025-09-11
+154,Srta. Bianca Vasconcelos,Campinas,2025-05-05
+155,Hellena Cavalcanti,Indaiatuba,2025-12-02
+156,Dra. Nicole Aragão,Itu,2025-02-24
+157,Isadora Campos,Campinas,2025-04-23
+158,Catarina Martins,Sorocaba,2025-12-23
+159,Vitória Novais,Indaiatuba,2025-08-26
+160,Luiza Sá,Campinas,2025-10-13
+161,Sofia Lima,Itu,2025-03-04
+162,Melissa Castro,Itu,2025-03-10
+163,Sra. Milena da Luz,Sorocaba,2025-12-08
+164,João Guilherme Vargas,Sorocaba,2025-10-14
+165,Raquel Pires,Itu,2025-06-12
+166,João Guilherme Macedo,Sorocaba,2025-11-10
+167,João Pedro da Costa,Sorocaba,2025-08-07
+168,Lucas Gabriel Dias,Campinas,2025-08-17
+169,Anna Liz Carvalho,Itu,2025-09-01
+170,Igor Gomes,Campinas,2025-05-13
+171,Srta. Hadassa Azevedo,Salto,2025-11-23
+172,Maria Luísa Farias,Itu,2025-09-24
+173,Nina Leão,Campinas,2025-11-17
+174,Gustavo Leão,Itu,2025-05-21
+175,Alícia Teixeira,Salto,2025-02-09
+176,Maria Helena Mendes,Salto,2025-05-01
+177,Luiz Gustavo da Rosa,Salto,2025-06-21
+178,Mariah Nascimento,Indaiatuba,2025-10-04
+179,Dra. Ísis Pereira,Campinas,2025-03-12
+180,Ryan Câmara,Itu,2025-04-29
+181,Pedro Henrique Mendonça,Campinas,2025-12-22
+182,Mathias Fernandes,Campinas,2025-12-28
+183,Maria Luiza Silveira,Itu,2025-02-02
+184,Ravi Lucca Cardoso,Salto,2025-07-28
+185,Yasmin Alves,Itu,2025-10-05
+186,Amanda Barros,Indaiatuba,2025-08-01
+187,Mariane Carvalho,Itu,2025-04-16
+188,Emilly Aragão,Sorocaba,2025-07-19
+189,Mateus Duarte,Indaiatuba,2025-12-23
+190,Rafael Duarte,Itu,2025-10-22
+191,Dr. João Lucas Sá,Indaiatuba,2025-09-02
+192,Isis Barros,Salto,2025-06-30
+193,Allana Souza,Itu,2025-07-19
+194,Ana Júlia Ferreira,Sorocaba,2025-10-03
+195,Bernardo Vasconcelos,Campinas,2025-11-05
+196,Ana Cecília Sá,Campinas,2025-09-07
+197,Josué Costa,Itu,2025-05-20
+198,Eduardo da Costa,Indaiatuba,2025-09-06
+199,Renan Rios,Salto,2025-07-19
+200,Henrique Martins,Itu,2025-12-09
+201,Sra. Maria Eduarda Cavalcante,Itu,2025-03-26
+202,Bruna Vasconcelos,Sorocaba,2025-03-07
+203,Leonardo Caldeira,Indaiatuba,2025-10-01
+204,Amanda das Neves,Sorocaba,2025-07-21
+205,Maria Flor Gonçalves,Indaiatuba,2025-10-16
+206,Srta. Ana Vitória Pastor,Itu,2025-02-12
+207,Dra. Isabelly Caldeira,Itu,2025-03-11
+208,Sra. Bárbara Vieira,Indaiatuba,2025-04-04
+209,Ana Cecília Ferreira,Itu,2025-05-14
+210,Mariane Ribeiro,Campinas,2025-06-17
+211,Sr. Thiago Ramos,Salto,2025-08-21
+212,Sr. Otto Mendonça,Itu,2025-06-22
+213,Pedro Fonseca,Itu,2025-05-23
+214,Natália Santos,Indaiatuba,2025-05-10
+215,Pedro Henrique Cavalcanti,Indaiatuba,2025-08-29
+216,Dra. Júlia Pimenta,Indaiatuba,2025-10-04
+217,Rafaela Martins,Campinas,2025-06-29
+218,Juliana Duarte,Indaiatuba,2025-11-29
+219,Caio da Mota,Indaiatuba,2025-11-30
+220,Isabelly Sá,Campinas,2025-01-16
+221,Maria Helena Fernandes,Indaiatuba,2025-04-13
+222,Thales Duarte,Campinas,2025-11-15
+223,Ryan Cunha,Campinas,2025-05-03
+224,Dr. Luigi da Mota,Indaiatuba,2025-08-31
+225,Kamilly Novais,Campinas,2025-10-16
+226,Valentim Correia,Salto,2025-08-27
+227,Isaque Silveira,Campinas,2025-07-08
+228,Rebeca Novais,Sorocaba,2025-11-07
+229,Renan Ramos,Campinas,2025-02-28
+230,Sra. Melissa Vieira,Indaiatuba,2025-06-09
+231,Caleb da Rocha,Indaiatuba,2025-10-24
+232,Nathan Sales,Sorocaba,2025-06-09
+233,Leandro Ribeiro,Itu,2025-12-13
+234,Maria Eduarda Melo,Campinas,2025-07-23
+235,Vitória Ferreira,Sorocaba,2025-02-08
+236,Luísa Fogaça,Campinas,2025-12-20
+237,Sra. Júlia das Neves,Salto,2025-02-22
+238,Igor Campos,Sorocaba,2025-12-17
+239,Srta. Luara Campos,Sorocaba,2025-03-03
+240,Dra. Ester Correia,Salto,2025-01-22
+241,Rodrigo da Mota,Itu,2025-09-30
+242,Dra. Valentina Peixoto,Salto,2025-12-05
+243,Carlos Eduardo Correia,Sorocaba,2025-02-05
+244,Ian Fonseca,Salto,2025-11-28
+245,Kevin Albuquerque,Itu,2025-01-07
+246,Dra. Carolina da Mota,Indaiatuba,2025-09-08
+247,Benjamim Novaes,Salto,2025-08-10
+248,Davi Lucas Porto,Itu,2025-11-22
+249,Bella Albuquerque,Campinas,2025-12-29
+250,Larissa Melo,Campinas,2025-08-11
+251,Maysa Fernandes,Salto,2025-09-25
+252,Benjamim da Cunha,Sorocaba,2025-11-12
+253,Bruna Azevedo,Itu,2025-09-05
+254,Rebeca Barbosa,Sorocaba,2025-08-12
+255,Ana Júlia Cassiano,Salto,2025-05-18
+256,Kevin Barros,Indaiatuba,2025-05-06
+257,Dante Novais,Itu,2025-05-23
+258,Heloisa Vasconcelos,Itu,2025-05-05
+259,Maria Helena Machado,Sorocaba,2025-10-19
+260,Letícia Pastor,Itu,2025-12-09
+261,Lorena Nunes,Indaiatuba,2025-06-22
+262,Ana Liz Pimenta,Salto,2025-09-11
+263,Srta. Giovanna Pires,Itu,2025-04-04
+264,João Ribeiro,Salto,2025-04-19
+265,Emanuel da Costa,Salto,2025-05-13
+266,Yuri Barbosa,Sorocaba,2025-05-24
+267,Alexandre Jesus,Salto,2025-12-26
+268,Olivia da Rocha,Indaiatuba,2025-10-12
+269,Igor da Paz,Campinas,2025-09-22
+270,Sra. Mirella Barbosa,Campinas,2025-02-13
+271,Isabel da Luz,Itu,2025-07-28
+272,Fernanda Lima,Campinas,2025-10-12
+273,Yago Câmara,Itu,2025-12-20
+274,Clarice da Mata,Itu,2025-11-27
+275,Brayan Araújo,Indaiatuba,2025-08-18
+276,Leandro Peixoto,Salto,2025-02-17
+277,Dra. Laura Macedo,Itu,2025-04-24
+278,Ravi Lucca Sales,Campinas,2025-12-21
+279,Nathan da Mata,Sorocaba,2025-06-06
+280,Ágatha Monteiro,Itu,2025-07-08
+281,Anna Liz Peixoto,Sorocaba,2025-10-11
+282,Pedro Sousa,Itu,2025-06-26
+283,Dr. Apollo Borges,Salto,2025-10-09
+284,Antônio Teixeira,Itu,2025-06-30
+285,Juliana Oliveira,Salto,2025-05-19
+286,Erick Melo,Campinas,2025-05-09
+287,Melina da Mota,Campinas,2025-03-03
+288,Pedro Henrique Porto,Indaiatuba,2025-06-11
+289,Ayla Melo,Campinas,2025-10-02
+290,Dr. Lucas Gabriel Duarte,Campinas,2025-04-09
+291,Bella Castro,Salto,2025-09-05
+292,Dr. Thales da Paz,Sorocaba,2025-10-29
+293,Maria Liz Teixeira,Salto,2025-11-02
+294,Ana Carolina Marques,Campinas,2025-02-21
+295,Levi da Cunha,Campinas,2025-06-01
+296,Sr. Nathan Moraes,Campinas,2025-07-04
+297,Vitor Hugo Martins,Indaiatuba,2025-06-04
+298,Ana Júlia Correia,Sorocaba,2025-12-29
+299,Maria Cecília Pinto,Salto,2025-03-06
+300,Melina Teixeira,Indaiatuba,2025-01-24
+301,Gustavo da Mata,Salto,2025-10-11
+302,Caroline da Paz,Campinas,2025-12-24
+303,Raquel Campos,Itu,2025-11-23
+304,Isaque Santos,Indaiatuba,2025-02-22
+305,Leonardo Novaes,Salto,2025-10-21
+306,Yuri Jesus,Itu,2025-08-29
+307,Henry Gabriel Camargo,Salto,2025-08-14
+308,Bárbara Ramos,Indaiatuba,2025-04-05
+309,Theo Silva,Itu,2025-05-10
+310,Thomas Santos,Indaiatuba,2025-02-28
+311,Oliver Mendes,Itu,2025-07-25
+312,Isabelly Marques,Sorocaba,2025-02-07
+313,Clara Gomes,Indaiatuba,2025-11-19
+314,Thomas Souza,Campinas,2025-03-19
+315,Bernardo da Mota,Salto,2025-10-16
+316,Manuela Viana,Campinas,2025-02-13
+317,Juliana Abreu,Sorocaba,2025-03-02
+318,Kaique Pastor,Sorocaba,2025-08-02
+319,Rebeca Cassiano,Sorocaba,2025-11-02
+320,Zoe Mendes,Sorocaba,2025-04-26
+321,Dr. Yuri Teixeira,Itu,2025-07-14
+322,Maria Flor Marques,Salto,2025-08-15
+323,Sr. Isaque Oliveira,Itu,2025-10-29
+324,Isabel Vasconcelos,Sorocaba,2025-06-06
+325,Ana Clara Dias,Indaiatuba,2025-11-14
+326,Sra. Maria Helena Gomes,Indaiatuba,2025-11-09
+327,Clarice Monteiro,Campinas,2025-04-17
+328,Davi Lucas Montenegro,Indaiatuba,2025-05-16
+329,Luísa Brito,Campinas,2025-03-22
+330,Beatriz Moura,Sorocaba,2025-03-30
+331,Alice Silveira,Campinas,2025-02-08
+332,Nicolas Rezende,Itu,2025-01-02
+333,Breno Melo,Sorocaba,2025-08-19
+334,Lucca Pinto,Salto,2025-08-29
+335,Sra. Anna Liz Farias,Campinas,2025-01-17
+336,Yasmin Garcia,Salto,2025-05-28
+337,Dr. Vitor Hugo Andrade,Itu,2025-12-26
+338,Ana Lívia da Costa,Campinas,2025-02-06
+339,Laura da Conceição,Sorocaba,2025-05-16
+340,Srta. Maya Brito,Campinas,2025-12-05
+341,Beatriz Macedo,Indaiatuba,2025-08-06
+342,Kaique Alves,Campinas,2025-10-06
+343,Luan Vieira,Campinas,2025-11-28
+344,Juan Fogaça,Campinas,2025-05-17
+345,Dr. Diogo da Cruz,Indaiatuba,2025-02-06
+346,Maria Sophia Nunes,Salto,2025-03-26
+347,Emilly Cavalcante,Sorocaba,2025-11-01
+348,Bruno Pimenta,Itu,2025-05-28
+349,Isabella Monteiro,Itu,2025-03-05
+350,Cecília da Conceição,Salto,2025-12-19
+351,Jade Marques,Itu,2025-12-25
+352,Anthony Martins,Sorocaba,2025-05-20
+353,Yago Castro,Itu,2025-10-04
+354,Pedro Miguel Ferreira,Indaiatuba,2025-08-13
+355,Letícia Porto,Indaiatuba,2025-11-03
+356,Isis Marques,Salto,2025-08-10
+357,Gael Henrique Gomes,Salto,2025-11-06
+358,Bianca da Costa,Indaiatuba,2025-01-14
+359,Maria Alice Oliveira,Sorocaba,2025-04-28
+360,Juan Almeida,Indaiatuba,2025-10-28
+361,Maria Laura da Mota,Salto,2025-12-11
+362,Benicio Pereira,Indaiatuba,2025-10-23
+363,Sra. Laura Vasconcelos,Itu,2025-03-31
+364,Luiz Gustavo Câmara,Itu,2025-09-23
+365,Esther Pinto,Campinas,2025-05-23
+366,Davi Miguel Pires,Itu,2025-10-27
+367,Asafe das Neves,Itu,2025-11-22
+368,Ana Beatriz Pacheco,Itu,2025-02-16
+369,Sr. Caleb da Rocha,Itu,2025-06-28
+370,Dr. Erick Costa,Salto,2025-06-20
+371,Vitor Hugo Fonseca,Indaiatuba,2025-12-10
+372,Sarah da Mata,Salto,2025-03-24
+373,José Miguel Mendes,Itu,2025-07-30
+374,Lucca Camargo,Itu,2025-05-28
+375,Ana Vitória Casa Grande,Indaiatuba,2025-10-09
+376,Miguel Novais,Indaiatuba,2025-08-21
+377,Sr. Miguel Albuquerque,Salto,2025-06-11
+378,Vitor Gabriel Campos,Indaiatuba,2025-06-15
+379,Maria Eduarda Rocha,Sorocaba,2025-07-26
+380,Dra. Julia Pacheco,Sorocaba,2025-01-01
+381,Maria Fernanda Caldeira,Itu,2025-08-25
+382,Isabel Melo,Campinas,2025-01-28
+383,Luan Pimenta,Salto,2025-09-23
+384,Benício Porto,Itu,2025-11-15
+385,Liz Rezende,Itu,2025-11-17
+386,Bruna Carvalho,Campinas,2025-01-27
+387,Arthur Miguel da Rosa,Sorocaba,2025-05-17
+388,Bruna Brito,Salto,2025-03-09
+389,Vitor Gabriel Carvalho,Itu,2025-08-13
+390,Mirella Freitas,Indaiatuba,2025-03-04
+391,Ágatha Leão,Sorocaba,2025-11-19
+392,Daniela Leão,Campinas,2025-05-03
+393,Beatriz Mendonça,Sorocaba,2025-06-09
+394,Maria Luísa da Mota,Sorocaba,2025-01-08
+395,Léo Cunha,Indaiatuba,2025-07-28
+396,Melina da Costa,Indaiatuba,2025-04-26
+397,Sr. Léo Nogueira,Indaiatuba,2025-08-25
+398,Maria Alice Araújo,Campinas,2025-11-28
+399,Kamilly Correia,Salto,2025-09-13
+400,Rafael Borges,Salto,2025-09-18
+401,Hadassa Ramos,Itu,2025-08-01
+402,Alícia Aragão,Campinas,2025-08-30
+403,Sr. Davi Lucas Viana,Sorocaba,2025-08-22
+404,Gabrielly Azevedo,Itu,2025-03-16
+405,Giovanna Pastor,Sorocaba,2025-04-08
+406,Igor Farias,Campinas,2025-09-18
+407,Alexandre da Mota,Salto,2025-02-05
+408,Davi Lucca Nogueira,Salto,2025-08-01
+409,Erick Camargo,Salto,2025-09-17
+410,Amanda Cardoso,Salto,2025-01-02
+411,Luiz Henrique Vieira,Sorocaba,2025-06-02
+412,Lorenzo Almeida,Itu,2025-10-24
+413,João Aragão,Itu,2025-03-18
+414,Otto Moura,Itu,2025-10-03
+415,Benício Melo,Salto,2025-06-26
+416,Maria Cecília Moraes,Sorocaba,2025-10-10
+417,Bianca Machado,Itu,2025-07-13
+418,Hellena Pimenta,Campinas,2025-06-14
+419,Vicente da Rosa,Campinas,2025-12-24
+420,Ana Araújo,Itu,2025-10-20
+421,Maria Liz Lima,Itu,2025-04-30
+422,Bianca Mendonça,Salto,2025-01-23
+423,Sra. Ana Sophia Barros,Itu,2025-08-31
+424,Sr. Benício Cardoso,Campinas,2025-07-17
+425,Yan Silva,Indaiatuba,2025-09-11
+426,Dr. Vinícius da Rocha,Sorocaba,2025-03-06
+427,Sofia Pereira,Salto,2025-10-30
+428,Beatriz Vieira,Itu,2025-02-21
+429,Srta. Helena Lopes,Sorocaba,2025-02-21
+430,Heloísa Jesus,Indaiatuba,2025-08-22
+431,Dr. Murilo Leão,Itu,2025-03-15
+432,Srta. Luara Lima,Campinas,2025-12-02
+433,Dr. Marcelo Cassiano,Itu,2025-02-08
+434,Olívia Azevedo,Salto,2025-05-16
+435,Bryan Borges,Itu,2025-11-16
+436,Aylla Souza,Indaiatuba,2025-11-29
+437,Sra. Caroline Novais,Sorocaba,2025-06-18
+438,Lucas Rios,Salto,2025-07-14
+439,Noah Fogaça,Itu,2025-11-17
+440,Mariana Silveira,Indaiatuba,2025-10-05
+441,João Pedro Peixoto,Indaiatuba,2025-11-13
+442,Luiz Gustavo Caldeira,Salto,2025-05-01
+443,Sofia Cunha,Indaiatuba,2025-04-27
+444,Rodrigo Câmara,Indaiatuba,2025-08-11
+445,Luiz Fernando Novais,Indaiatuba,2025-11-21
+446,Sr. João Lucas Oliveira,Campinas,2025-08-16
+447,Paulo Novais,Salto,2025-12-22
+448,Amanda Pereira,Indaiatuba,2025-01-15
+449,Juliana Alves,Indaiatuba,2025-06-16
+450,João Gabriel Sampaio,Salto,2025-05-31
+451,Lucca Ferreira,Itu,2025-07-11
+452,Fernando Casa Grande,Campinas,2025-03-16
+453,Maria Liz Azevedo,Itu,2025-09-29
+454,Arthur Borges,Campinas,2025-10-17
+455,Dra. Helena Garcia,Campinas,2025-03-29
+456,Mirella Fernandes,Sorocaba,2025-02-10
+457,Léo das Neves,Sorocaba,2025-07-15
+458,Sra. Antonella Aragão,Campinas,2025-12-16
+459,Emanuel Sá,Sorocaba,2025-09-12
+460,Ana Julia Rocha,Campinas,2025-03-15
+461,João Gabriel Macedo,Salto,2025-08-25
+462,Mariana Mendonça,Salto,2025-08-24
+463,Melina Leão,Indaiatuba,2025-12-08
+464,Henrique Sá,Salto,2025-08-27
+465,Bruna Ferreira,Sorocaba,2025-12-13
+466,Brenda da Paz,Indaiatuba,2025-03-22
+467,Raquel Moura,Salto,2025-08-15
+468,Lorena Aparecida,Salto,2025-10-28
+469,Miguel Peixoto,Itu,2025-11-24
+470,André Costela,Salto,2025-12-20
+471,Heitor Vargas,Salto,2025-08-22
+472,José Miguel da Rocha,Itu,2025-04-12
+473,Sr. André Monteiro,Indaiatuba,2025-09-05
+474,Sra. Emanuella Cardoso,Itu,2025-05-02
+475,Yasmin Santos,Salto,2025-10-20
+476,Theodoro Novais,Salto,2025-10-22
+477,Maria Barbosa,Salto,2025-12-25
+478,Ana Cecília Lopes,Itu,2025-01-12
+479,Raul Barbosa,Indaiatuba,2025-05-21
+480,Dr. Nathan Santos,Indaiatuba,2025-10-17
+481,Maria Vitória da Rocha,Itu,2025-11-07
+482,Nathan Almeida,Campinas,2025-05-27
+483,Sr. Raul Sales,Salto,2025-11-07
+484,Sr. Pedro Henrique Caldeira,Campinas,2025-04-23
+485,Pedro Henrique Pastor,Salto,2025-11-14
+486,Valentina Barros,Campinas,2025-12-14
+487,Luana Souza,Indaiatuba,2025-11-18
+488,Sr. Lucas Gabriel Vasconcelos,Indaiatuba,2025-11-18
+489,Breno Moraes,Itu,2025-06-08
+490,Bruna Moura,Sorocaba,2025-01-18
+491,Evelyn Vasconcelos,Campinas,2025-07-06
+492,Dr. Diogo da Costa,Salto,2025-02-16
+493,Diogo da Cunha,Itu,2025-06-17
+494,Erick Pereira,Campinas,2025-03-31
+495,Breno Cavalcanti,Sorocaba,2025-03-09
+496,Sabrina Martins,Sorocaba,2025-07-07
+497,Melissa Rodrigues,Salto,2025-09-14
+498,Luna Pires,Salto,2025-03-26
+499,Sr. Pedro Lucas Azevedo,Salto,2025-09-04
+500,Melina Pires,Indaiatuba,2025-06-23
